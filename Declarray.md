@@ -1,5 +1,3 @@
-# Declarray
-
 ## What is Declarray?
 
 **Declarray** is my own linq like library for manipulations with collections. I did it just for improve my skills at my free time.
